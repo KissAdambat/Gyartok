@@ -1,0 +1,21 @@
+﻿<Window x:Class="Gyartok.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Gyartok"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <DataGrid x:Name="datagrid" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="0,0,242,0" AutoGenerateColumns="True"
+                  IsReadOnly="True"
+                  CanUserAddRows="False"
+                  CanUserDeleteRows="False"
+                  SelectionMode="Single"
+                  SelectionUnit="FullRow"/>
+        <Button x:Name="dbbtn" Content="Darabszám" HorizontalAlignment="Left" Margin="630,47,0,0" VerticalAlignment="Top" Width="128" Click="dbbtn_Click"/>
+        <Button x:Name="leanyvbtn" Content="Legtöbb leányvállalat" HorizontalAlignment="Left" Margin="630,152,0,0" VerticalAlignment="Top" Width="128" Click="leanyvbtn_Click"/>
+        <Button x:Name="exitbtn" Content="Kilépés" HorizontalAlignment="Left" Margin="630,392,0,0" VerticalAlignment="Top" Width="128"/>
+
+    </Grid>
+</Window>
